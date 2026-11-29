@@ -1,9 +1,9 @@
 cask "nauterm" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.4.1"
-  sha256 arm:   "831507dd4ac37f7765aa981c70e13a0cc7dfd2e4002ed22b4879ba832d56c507",
-         intel: "6aca1b5d9ff821581c1592ab6189729aaecb2d60bbe90186c53b52cb41df5f22"
+  version "0.4.2"
+  sha256 arm:   "a91233d0879b53104f1b495c54ad054747cfe936a218f9b2ee8099e02dabefd0",
+         intel: "88241c693b6ffad2981d3cb60fc45e540335ad443184a2f053926556ce17d85c"
 
   url "https://github.com/korvect/nauterm/releases/download/v#{version}/Nauterm-#{version}-macos-#{arch}.app.zip"
   name "Nauterm"
